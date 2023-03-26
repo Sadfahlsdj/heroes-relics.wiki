@@ -36,19 +36,21 @@ Blood of Riegan(any tipped arrow works):
 As promised, every special blood corresponds to a weapon. Each weapon is crafted with its corresponding blood type and two umbral steels as shown:
 <img width="147" alt="image" src="https://user-images.githubusercontent.com/124646333/227764199-35ce6434-f735-4589-8d80-16416319e0a4.png">
 
-Beastly:  Blutgang
+Each weapon has a "combat art", an activatable ability(default key: g) that costs some HP in exchange for making your next attack(or two) have cool effects. An overview of each weapon's combat art will be provided. Every weapon is a sword-type other than Failnaught, which is a bow.
 
-Blaiddyd:  Areadbhar
+Beastly:  Blutgang; inflicts a powerful wither but will also self-inflict wither when activated
 
-Charon: Thunderbrand
+Blaiddyd:  Areadbhar; next attack straight up does a lot of extra damage(nerfed against the wither & ender dragon)
 
-Galatea: Luin
+Charon: Thunderbrand; next 2 attacks summon lightning - lightning will damage you too so watch out!
 
-Gautier: Lance of Ruin
+Galatea: Luin; next attack inflicts a powerful burning effect
 
-Heaven-sent: Sword of the Creator
+Gautier: Lance of Ruin; next attack will do a lot of extra damage to flying enemies, and a TON to dragons
 
-Riegan: Failnaught
+Heaven-sent: Sword of the Creator; next attack will have extra range & damage
+
+Riegan: Failnaught; next shot will disable enemy melee attacks for a short time
 
 Fans of a certain turn-based JRPG will likely instantly recognize every single one of these. For what these items do... the in-game tooltips, as well as a healthy amount of testing, should provide enough information.
 
